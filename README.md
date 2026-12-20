@@ -53,7 +53,3 @@ I'm a Computer and AI Engineering student pursuing a dual degree at Ain Shams Un
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mohamed-samy07/)
 [![Email](https://img.shields.io/badge/Email-D32F2F?style=for-the-badge)](mailto:mohamedahmedsamy7@outlook.com)
 [![GitHub repositories](https://img.shields.io/badge/GitHub-Repositories-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/samyzzz07?tab=repositories)
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=samyzzz07&theme=react&show_icons=true&hide_border=true&count_private=true&bg_color=1a1b27)
