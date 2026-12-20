@@ -56,4 +56,4 @@ I'm a Computer and AI Engineering student pursuing a dual degree at Ain Shams Un
 
 ## 📊 GitHub Stats
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=samyzzz07&theme=default&show_icons=true&hide_border=true&count_private=true)](https://github-readme-stats.vercel.app/api?username=samyzzz07&theme=tokyonight&show_icons=true&hide_border=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=samyzzz07&theme=tokyonight&show_icons=true&hide_border=true&count_private=true&bg_color=1a1b27)
