@@ -27,7 +27,6 @@ I'm a Computer and AI Engineering student pursuing a dual degree at Ain Shams Un
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-B93823?style=for-the-badge&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-A04B0D?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Optuna](https://img.shields.io/badge/Optuna-345995?style=for-the-badge)
 ![Streamlit](https://img.shields.io/badge/Streamlit-B91C38?style=for-the-badge&logo=streamlit&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-6950A1?style=for-the-badge)
@@ -43,7 +42,6 @@ I'm a Computer and AI Engineering student pursuing a dual degree at Ain Shams Un
 ![JUnit](https://img.shields.io/badge/JUnit-237A63?style=for-the-badge&logo=junit5&logoColor=white)
 
 ![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=for-the-badge&logo=ros&logoColor=white)
-![CARLA](https://img.shields.io/badge/CARLA-047857?style=for-the-badge)
 ![Verilog](https://img.shields.io/badge/Verilog-6D28D9?style=for-the-badge)
 ![Vivado](https://img.shields.io/badge/Vivado-8A2635?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-B43D27?style=for-the-badge&logo=git&logoColor=white)
